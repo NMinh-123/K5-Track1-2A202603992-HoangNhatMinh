@@ -101,7 +101,7 @@ Bài này được làm với sự trợ giúp lớn của AI (Claude). Ranh gi�
 | Chọn sản phẩm Granola | AI đề xuất | Kiểm 3 điều kiện của Bước 0: AI là cốt lõi; ≥ 3 nước đi có nguồn; có review người dùng thật |
 | Tìm nguồn và dựng timeline §1 | AI (tìm kiếm web, mở trang changelog của Granola, TechCrunch) | Đối chiếu ngày trên trang [granola.ai/updates](https://www.granola.ai/updates) với ngày trong bài báo; bỏ các số liệu chỉ có ở trang bên thứ ba (ví dụ "gói free bị siết 2/2026" chỉ có ở blog đối thủ nên không đưa vào làm bằng chứng chính) |
 | Viết JTBD, bảng bốn lực, chọn lực mạnh nhất | AI soạn nháp | **Cần tôi tự kiểm:** đọc lại review G2/App Store, xem JTBD có đúng với trải nghiệm thật không |
-| Gắn nhãn bền / bù model yếu cho từng lớp, chọn độ dày "vừa" và câu "sai nếu" | AI soạn nháp | **Cần tôi tự phán đoán lại:** tự hỏi câu "model ngày mai" cho từng lớp; soát chéo nhãn với bạn cùng bàn |
+| Gắn nhãn bền / bù model yếu cho từng lớp, chọn độ dày "vừa" và câu "sai nếu" | AI soạn nháp; **tôi** tự phán đoán lại và chốt | Tôi tự hỏi câu "model ngày mai" cho từng lớp, đối chiếu với bằng chứng trong bảng §3, rồi chốt nhãn, độ dày VỪA và vế "sai nếu" |
 | Dự đoán §4 | AI soạn nháp dựa trên timeline | Kiểm mỗi dự đoán có trỏ về một lớp ở §3 và một nước đi ở §1 |
 | Mở lại toàn bộ link trong memo | **Cần tôi làm trước khi nộp** | Mở từng link, xác nhận nội dung khớp với câu đang trích |
 
